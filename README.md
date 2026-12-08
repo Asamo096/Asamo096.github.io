@@ -10,7 +10,7 @@
 <!-- 打字机 -->
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=00F5FF&width=435&lines=console.log(%22Welcome%22);I'm+from+Xheshou+." alt="Typing" />
-> 🌸 我闭南楼看道书，幽帘清寂在仙居。
+> 🌸 芳洲拾翠暮忘归，秀野踏青来不定。
 
 
 <!-- GitHub 数据三连 -->
