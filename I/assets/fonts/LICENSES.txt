@@ -1,0 +1,18 @@
+Subset webfonts bundled with this card
+======================================
+
+Both fonts are distributed under the SIL Open Font License, Version 1.1.
+
+1. mashanzheng-subset.woff2
+   Family: Ma Shan Zheng (马善政毛笔楷书)
+   Source: https://fonts.google.com/specimen/Ma+Shan+Zheng
+   License: SIL Open Font License 1.1
+
+2. lxgwwenkaitc-subset.woff2
+   Family: LXGW WenKai TC (霞鹜文楷 TC)
+   Source: https://fonts.google.com/specimen/LXGW+WenKai+TC
+   License: SIL Open Font License 1.1
+
+The files were subsetted via Google Fonts to only include the characters used
+on this page. If you edit the page text, run `python tools/subset-fonts.py`
+from the project root to regenerate them.

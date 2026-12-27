@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, viewport-fit=cover"
+        />
+        <meta name="theme-color" content="#f7efe2" />
+        <meta name="color-scheme" content="light" />
+        <meta
+            name="description"
+            content="1.22 生日快乐。17 朵洋桔梗，送给最爱的 17 号。"
+        />
+        <title>程秀琪 · 生日快乐</title>
+        <link
+            rel="icon"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f7efe2'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23e7a9b7'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='24' fill='%23fffaf0'%3E17%3C/text%3E%3C/svg%3E"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- 空中轻飘的花瓣 -->
+        <div class="petals" id="petals" aria-hidden="true"></div>
+
+        <!-- 开场：信封 -->
+        <section class="gate" id="gate" aria-label="拆开信封">
+            <div class="gate__inner">
+                <p class="gate__eyebrow">JANUARY · 22</p>
+                <p class="gate__title">给十七号的一封信</p>
+
+                <button
+                    class="envelope"
+                    id="openBtn"
+                    type="button"
+                    aria-label="拆开信封"
+                >
+                    <svg
+                        class="envelope__art"
+                        viewBox="0 0 320 232"
+                        role="img"
+                        aria-hidden="true"
+                    >
+                        <ellipse
+                            cx="160"
+                            cy="214"
+                            rx="112"
+                            ry="8"
+                            fill="#8a624e"
+                            opacity=".13"
+                        />
+                        <!-- 信封主体 -->
+                        <path
+                            d="M 29 79 C 28 70 34 66 44 67 L 274 62 C 286 62 292 68 293 79 L 297 170 C 297 183 289 191 276 192 L 45 198 C 32 198 25 191 25 179 Z"
+                            fill="#fbf6ea"
+                            stroke="#5c4a41"
+                            stroke-width="2"
+                            stroke-linejoin="round"
+                            stroke-opacity=".8"
+                        />
+                        <!-- 信封底部折线 -->
+                        <path
+                            d="M 28 184 C 72 166 122 148 152 138 M 293 178 C 252 161 204 146 168 137"
+                            fill="none"
+                            stroke="#5c4a41"
+                            stroke-width="1.4"
+                            stroke-linecap="round"
+                            stroke-opacity=".32"
+                        />
+                        <!-- 封舌 -->
+                        <path
+                            d="M 28 76 C 34 66 44 64 54 65 L 268 61 C 282 61 291 66 294 73 C 252 82 202 102 163 138 C 123 105 74 83 28 76 Z"
+                            fill="#f2e4d2"
+                            stroke="#5c4a41"
+                            stroke-width="1.9"
+                            stroke-linejoin="round"
+                            stroke-opacity=".78"
+                        />
+                        <path
+                            d="M 43 81 C 82 92 122 111 160 140 C 197 112 239 92 279 80"
+                            fill="none"
+                            stroke="#b98a76"
+                            stroke-width="1.2"
+                            stroke-linecap="round"
+                            stroke-dasharray="3 6"
+                            opacity=".55"
+                        />
+                        <!-- 火漆印 -->
+                        <g class="seal">
+                            <circle
+                                cx="161"
+                                cy="139"
+                                r="24"
+                                fill="#c97f94"
+                                stroke="#5c4a41"
+                                stroke-width="1.4"
+                                stroke-opacity=".55"
+                            />
+                            <circle
+                                cx="161"
+                                cy="139"
+                                r="19"
+                                fill="none"
+                                stroke="#fff7ea"
+                                stroke-width="1.3"
+                                stroke-dasharray="2.5 3.5"
+                                opacity=".7"
+                            />
+                            <text
+                                x="161"
+                                y="147"
+                                text-anchor="middle"
+                                class="seal__num"
+                            >
+                                17
+                            </text>
+                        </g>
+                        <!-- 角落的小洋桔梗 -->
+                        <g
+                            fill="none"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path
+                                d="M 236 184 C 241 174 248 166 259 159"
+                                stroke="#8fa184"
+                                stroke-width="2"
+                            />
+                            <path
+                                d="M 246 171 C 239 168 234 170 231 175 C 238 176 243 175 246 171 Z"
+                                fill="#a9b9a1"
+                                stroke="#6f8468"
+                                stroke-width="1"
+                            />
+                            <path
+                                d="M 252 166 C 251 158 254 154 260 152 C 260 159 258 164 252 166 Z"
+                                fill="#a9b9a1"
+                                stroke="#6f8468"
+                                stroke-width="1"
+                            />
+                            <path
+                                d="M 260 158 C 251 152 252 143 260 139 C 268 143 269 152 260 158 Z"
+                                fill="#f1bfcb"
+                                stroke="#a56477"
+                                stroke-width="1.1"
+                            />
+                            <path
+                                d="M 260 158 C 264 149 271 147 276 149 C 274 155 268 159 260 158 Z"
+                                fill="#f6d2da"
+                                stroke="#a56477"
+                                stroke-width="1.1"
+                            />
+                            <path
+                                d="M 260 158 C 257 150 258 141 261 136"
+                                stroke="#a56477"
+                                stroke-width=".9"
+                                opacity=".7"
+                            />
+                        </g>
+                        <!-- 手写 To 17 -->
+                        <text
+                            x="48"
+                            y="165"
+                            class="env__to"
+                            transform="rotate(-5 48 165)"
+                        >
+                            To 17
+                        </text>
+                        <!-- 小星点 -->
+                        <g
+                            stroke="#b98586"
+                            stroke-width="1.4"
+                            stroke-linecap="round"
+                            opacity=".5"
+                        >
+                            <path d="M 48 132 h 9 M 52.5 127.5 v 9" />
+                            <path d="M 274 118 h 8 M 278 114 v 8" />
+                            <circle
+                                cx="66"
+                                cy="52"
+                                r="1.6"
+                                fill="#b98586"
+                                stroke="none"
+                            />
+                            <circle
+                                cx="252"
+                                cy="42"
+                                r="1.4"
+                                fill="#b98586"
+                                stroke="none"
+                            />
+                        </g>
+                    </svg>
+                </button>
+                <!-- --
+                <p class="envelope__hint">轻触拆开</p>
+                <p class="gate__note">建议打开声音，慢慢看</p>
+                -->
+            </div>
+        </section>
+
+        <!-- 贺卡正文 -->
+        <main class="card" id="card">
+            <button
+                class="music-btn"
+                id="musicBtn"
+                type="button"
+                aria-label="关闭音乐"
+                aria-pressed="true"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <g
+                        class="music-note"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    >
+                        <path d="M9.5 17.2V6.4l8-1.8v10.6" />
+                        <ellipse cx="7.3" cy="17.4" rx="2.4" ry="1.9" />
+                        <ellipse cx="15.3" cy="15.4" rx="2.4" ry="1.9" />
+                    </g>
+                    <path
+                        class="music-slash"
+                        d="M4.2 19.6 L19.8 4.4"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                    />
+                </svg>
+            </button>
+
+            <!-- 首屏 -->
+            <section class="hero">
+                <svg
+                    class="hero__sprig"
+                    id="sprigSvg"
+                    viewBox="0 0 140 130"
+                    aria-hidden="true"
+                ></svg>
+                <p class="hero__date">JANUARY · 22</p>
+                <h1 class="hero__title">
+                    生日快乐，<br /><span class="hero__name">程秀琪</span>
+                </h1>
+                <p class="hero__sub">好耶！又长大了一岁！</p>
+                <p class="scroll-hint">
+                    <!--<span>往下翻</span>-->
+                    <svg viewBox="0 0 24 40" aria-hidden="true">
+                        <path
+                            d="M12 3 C11 12 13 22 12 33 M5 26 C8 29 10 32 12 35 C14 32 17 29 20 25"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.6"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+                    </svg>
+                </p>
+            </section>
+
+            <!-- 手写信 -->
+            <section class="letter-wrap">
+                <article class="letter reveal">
+                    <p class="letter__to">TO 程秀琪：</p>
+                    <p class="letter__cake">生日快乐！</p>
+                    <!--
+                    <p>
+                        听说，十七朵洋桔梗<br />要送给最爱的十七号。<br />就照着这句话，认认真真<br />数了十七朵，画在这里。
+                    </p>
+                    -->
+                    <p>
+                        洋桔梗的花语，<br />是「真诚不变的爱」，<br />也有「感动」的意思。<br />其实比起花语，<br />我更想说的是——<br />很高兴认识你。<br />也很高兴，你愿意把那么多<br />认真和期待，分给我一份。
+                    </p>
+                    <p>
+                        新的一岁，愿你眼里有光，<br />心里有底；<br />想去的远方都有人同行，<br />想做的事都不被辜负。<br />至于那些还没说出口的话，<br />就等下次见面，<br />再慢慢讲给你听吧。
+                    </p>
+                    <p class="letter__sign">
+                        纸盒子<span class="letter__heart" aria-hidden="true"
+                            >♡</span
+                        >
+                    </p>
+                    <p class="letter__date">1.22</p>
+                </article>
+            </section>
+
+            <!-- 花束 -->
+            <section class="bouquet-sec" id="bouquetSec">
+                <p class="bouquet__eyebrow">17 · EUSTOMA</p>
+                <h2 class="bouquet__title">
+                    <span class="num">17</span>朵洋桔梗<br />送给可爱的<span
+                        class="num"
+                        >程秀琪</span
+                    >！
+                </h2>
+                <button
+                    class="bouquet-btn"
+                    id="bouquetBtn"
+                    type="button"
+                    aria-label="17朵洋桔梗花束，轻触送给它一阵风"
+                >
+                    <svg
+                        id="bouquetSvg"
+                        viewBox="40 30 280 440"
+                        aria-hidden="true"
+                    ></svg>
+                </button>
+                <!--<p class="bouquet__hint">轻触花束，送给它一阵风</p>-->
+            </section>
+
+            <!-- 小猫送花 -->
+            <section class="kitty-sec" id="kittySec">
+                <p class="kitty__eyebrow">A LITTLE MESSENGER</p>
+                <h2 class="kitty__title">小猫先替我把花送到啦</h2>
+                <button
+                    class="kitty-frame"
+                    id="kittyBtn"
+                    type="button"
+                    aria-label="小猫送花动画，轻触播放或重播"
+                >
+                    <video
+                        class="kitty-video"
+                        id="kittyVideo"
+                        muted
+                        playsinline
+                        webkit-playsinline
+                        preload="auto"
+                        disablepictureinpicture
+                        disableremoteplayback
+                        aria-hidden="true"
+                    >
+                        <source
+                            src="assets/video/kitten-flowers.mp4"
+                            type="video/mp4"
+                        />
+                    </video>
+                    <span class="kitty-replay" aria-hidden="true">
+                        <svg class="icon-play" viewBox="0 0 24 24">
+                            <path
+                                d="M9 6.6 C 9 5.7 9.9 5.2 10.7 5.6 L 18 9.8 C 18.8 10.3 18.8 11.5 18 12 L 10.7 16.2 C 9.9 16.6 9 16.1 9 15.2 Z"
+                                fill="currentColor"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+                        <svg class="icon-replay" viewBox="0 0 24 24">
+                            <path
+                                d="M19.2 8.6 A 8 8 0 1 0 20 13.4 M19.6 4.4 L19.4 8.8 L15 8.6"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+                    </span>
+                </button>
+                <p class="kitty__caption">它说，以后想多和你见面。</p>
+                <!--<p class="kitty__hint">轻触画面，让小猫再送一次</p>-->
+            </section>
+
+            <!-- 结尾 -->
+            <footer class="footer reveal">
+                <svg
+                    class="footer__wave"
+                    viewBox="0 0 120 12"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M3 7 C 14 2 22 11 34 6 C 46 1 54 10 66 6 C 78 2 88 10 99 5 C 105 2 112 5 117 6"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.4"
+                        stroke-linecap="round"
+                    />
+                </svg>
+                <p class="footer__main">
+                    花是画的，不会谢, 可以一直陪着你<br />
+                </p>
+                <p class="footer__ps">
+                    这张卡片是代码写的，<br />只花了一点脑细胞。<br />所以——不许有负担!
+                </p>
+                <p class="footer__sig">纸盒子 · 1.22</p>
+            </footer>
+        </main>
+
+        <script src="main.js"></script>
+    </body>
+</html>
