@@ -10,7 +10,7 @@
 <!-- 打字机 -->
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=00F5FF&width=435&lines=console.log(%22Welcome%22);I'm+from+Xheshou+." alt="Typing" />
-> 🌸 野竹交淇水，秋瓜蔓帝邱。
+> 🌸 寂寞深闺，柔肠一寸愁千缕。
 
 
 <!-- GitHub 数据三连 -->
